@@ -1,0 +1,12 @@
+name: nmeta-tools
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - kraken2>=2.1.3
+  - bracken>=2.9
+  - nanoplot>=1.42
+  - seqkit>=2.8
+  - curl
+  - pigz

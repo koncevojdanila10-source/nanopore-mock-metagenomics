@@ -1,0 +1,3 @@
+name	run_accession	sample_title	instrument_model	read_count	base_count	fastq_ftp
+EVEN	ERR3152364	Zymo-EVEN	GridION	3491390	14382711098	ftp.sra.ebi.ac.uk/vol1/fastq/ERR315/004/ERR3152364/ERR3152364.fastq.gz
+LOG	ERR3152366	Zymo-LOG	GridION	3667480	16506755978	ftp.sra.ebi.ac.uk/vol1/fastq/ERR315/006/ERR3152366/ERR3152366.fastq.gz

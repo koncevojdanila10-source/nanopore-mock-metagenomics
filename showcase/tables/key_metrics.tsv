@@ -1,0 +1,11 @@
+metric	value
+Samples (runs x replicates)	10
+Genera before / after filtering	14 / 14
+EVEN: reads assigned to the 8 expected genera	99.3%
+LOG: reads assigned to the 8 expected genera	99.8%
+EVEN: mean absolute error vs. 12.5% per genus	4.30 pp
+Shannon, Wilcoxon rank-sum test	W = 25, p = 0.0122
+Shannon median per group	EVEN = 2.03; LOG = 0.31
+PERMANOVA (Bray–Curtis ~ group)	R2 = 1.000, p = 0.008
+Bray–Curtis within / between groups (mean)	0.005 / 0.772
+PERMANOVA (Aitchison ~ group)	R2 = 0.929, p = 0.012

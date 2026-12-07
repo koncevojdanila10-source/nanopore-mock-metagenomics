@@ -1,0 +1,1 @@
+https://genome-idx.s3.amazonaws.com/kraken/k2_standard_08gb_20250402.tar.gz

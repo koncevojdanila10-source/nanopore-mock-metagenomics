@@ -1,0 +1,29 @@
+# Raw data and the Kraken2 database (downloaded by scripts/01_*.sh)
+/data/
+
+# Generated results (re-created by the pipeline); curated copies live in showcase/
+/results/
+/logs/
+
+# Heavy bioinformatics files
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.k2d
+*.kmer_distrib
+*.tar.gz
+*.bam
+*.sam
+
+# R / editor / OS junk
+.Rhistory
+.RData
+.Rproj.user/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep the curated showcase
+!showcase/**

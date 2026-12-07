@@ -1,0 +1,7 @@
+name: nmeta-r
+channels:
+  - conda-forge
+dependencies:
+  - r-base>=4.3
+  - r-vegan
+  - r-ggplot2
